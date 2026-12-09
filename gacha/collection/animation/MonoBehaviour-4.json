@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1042046814251749050
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5527390960491668153
+  },
+  "m_Name": "",
+  "targetGraphic": {
+    "m_FileID": 0,
+    "m_PathID": 7695482927525858977
+  },
+  "loadingObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "notFoundObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "doCache": 1,
+  "showIndicator": 0,
+  "onDisableUnload": 0
+}
