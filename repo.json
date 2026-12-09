@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-gacha",
+  "kind": "gacha",
+  "mode": "index-only",
+  "childManaged": true,
+  "children": [
+    "untitled-gacha-ab-gacha-0299-0399",
+    "untitled-gacha-ab-gacha-0400-0499",
+    "untitled-gacha-ab-gacha-0500-0599",
+    "untitled-gacha-ab-gacha-0600-0699",
+    "untitled-gacha-ab-gacha-0700-0799",
+    "untitled-gacha-ab-gacha-0800-0899",
+    "untitled-gacha-ab-gacha-0900-0999",
+    "untitled-gacha-ab-gacha-4000-4099"
+  ],
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-gacha/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-gacha/",
+  "status": "planned"
+}
