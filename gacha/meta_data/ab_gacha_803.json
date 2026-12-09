@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8764450515459122036
+  },
+  "m_Name": "ab_gacha_803",
+  "backName": "background",
+  "screenNames": [
+    "page1",
+    "page2",
+    "page3",
+    "page4",
+    "page5",
+    "page6"
+  ],
+  "movieBundleNames": [
+    "movie/gacha/ab_gacha_803_mv1",
+    "movie/gacha/ab_gacha_803_mv2",
+    "movie/gacha/ab_gacha_803_mv3",
+    "movie/gacha/ab_gacha_803_mv4",
+    "movie/gacha/ab_gacha_803_mv5",
+    "movie/gacha/ab_gacha_803_mv6"
+  ]
+}

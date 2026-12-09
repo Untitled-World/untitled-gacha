@@ -1,0 +1,85 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7003436656351366285
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7835186026493409273
+  },
+  "m_Name": "",
+  "behaviour": 0,
+  "curve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.07967386394739151
+      },
+      {
+        "time": 0.10337931662797928,
+        "value": 0.9978879690170288,
+        "inSlope": 0.011925892904400826,
+        "outSlope": 0.011925892904400826,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.37893766164779663
+      },
+      {
+        "time": 0.20077410340309143,
+        "value": 0.002552330493927002,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 0.979156494140625,
+        "value": -0.00235748291015625,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.06391291320323944,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "duration": 1.0,
+  "delay": 0.125,
+  "loopType": 1,
+  "loopCount": 0,
+  "componentType": 1,
+  "direction": 0,
+  "startTiming": 2,
+  "reference": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "dontKillIfDisable": 0,
+  "onFinished": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "isReflesh": 0,
+  "syncGameTime": 0,
+  "from": {
+    "x": 0.6666666865348816,
+    "y": 0.6666666865348816,
+    "z": 1.0
+  },
+  "to": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  }
+}

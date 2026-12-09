@@ -1,0 +1,61 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4784802896529432728
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8589744964694585697
+  },
+  "m_Name": "",
+  "thumbnailImage": {
+    "m_FileID": 0,
+    "m_PathID": -6736566854008616989
+  },
+  "textureLoader": {
+    "m_FileID": 0,
+    "m_PathID": -7935052398401678229
+  },
+  "innerText": {
+    "m_FileID": 0,
+    "m_PathID": -798220422159579879
+  },
+  "thumbnailCanvasGroup": {
+    "m_FileID": 0,
+    "m_PathID": 6884678949501628626
+  },
+  "disableCover": {
+    "m_FileID": 0,
+    "m_PathID": -4380963332613959197
+  },
+  "preserveAspect": 0,
+  "labelImage": {
+    "m_FileID": 0,
+    "m_PathID": -5318247639270048246
+  },
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": 2344490079100835691
+  },
+  "clickDetector": {
+    "m_FileID": 0,
+    "m_PathID": 6405065377107786474
+  },
+  "frameImage": {
+    "m_FileID": 0,
+    "m_PathID": 2740127092856205898
+  },
+  "frameMask": {
+    "m_FileID": 0,
+    "m_PathID": -7782776422557192260
+  },
+  "thumbnailBase": {
+    "m_FileID": 0,
+    "m_PathID": -3288779963545709710
+  },
+  "_zoomIcon": {
+    "m_FileID": 0,
+    "m_PathID": -3615453435401292505
+  }
+}

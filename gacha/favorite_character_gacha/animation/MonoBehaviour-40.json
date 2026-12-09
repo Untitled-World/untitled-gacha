@@ -1,0 +1,85 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -693375393784164700
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -765462949210364267
+  },
+  "m_Name": "",
+  "circleTweens": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7860617760926268282
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4896429799657829994
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7249160290281852449
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3912481009178522383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 295982747353178762
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 729202327292114306
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7137790910492474322
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6010056399220053314
+    }
+  ],
+  "circleImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8399586528199827487
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8304804353694425344
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3334794027625104775
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5767590612960839661
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6097442498755765383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5318880186902479070
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7994426440652642926
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -241680109787880242
+    }
+  ],
+  "colorType": 3,
+  "canvasGroup": {
+    "m_FileID": 0,
+    "m_PathID": -8544158232709092751
+  }
+}

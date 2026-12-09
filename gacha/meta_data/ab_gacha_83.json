@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8764450515459122036
+  },
+  "m_Name": "ab_gacha_83",
+  "backName": "background",
+  "screenNames": [
+    "page1",
+    "page2"
+  ],
+  "movieBundleNames": [
+    "movie/gacha/ab_gacha_82_mv1",
+    "movie/gacha/ab_gacha_82_mv2"
+  ]
+}

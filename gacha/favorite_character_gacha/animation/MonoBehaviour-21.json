@@ -1,0 +1,58 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3032094632030847937
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3195969544963141581
+  },
+  "m_Name": "",
+  "isAllowedClose": 1,
+  "canvasGroup": {
+    "m_FileID": 0,
+    "m_PathID": -9028271937793685676
+  },
+  "mainText": {
+    "m_FileID": 0,
+    "m_PathID": 7298426064918775202
+  },
+  "touchController": {
+    "m_FileID": 0,
+    "m_PathID": -325051055974805912
+  },
+  "adjustSize": 1,
+  "baseCenterRt": {
+    "m_FileID": 0,
+    "m_PathID": -7260616727956882682
+  },
+  "baseSideRts": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4464175963225823598
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6110721253309497764
+    }
+  ],
+  "padding": {
+    "m_Left": 30,
+    "m_Right": 30,
+    "m_Top": 34,
+    "m_Bottom": 34
+  },
+  "maxSize": {
+    "x": 800.0,
+    "y": 96.0
+  },
+  "textSizeFitter": {
+    "m_FileID": 0,
+    "m_PathID": 5024547460188745530
+  },
+  "textLayoutElement": {
+    "m_FileID": 0,
+    "m_PathID": -8689483723203473310
+  }
+}

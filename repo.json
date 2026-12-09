@@ -17,5 +17,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-gacha/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-gacha/",
-  "status": "planned"
+  "status": "ready"
 }
