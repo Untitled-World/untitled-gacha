@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 553681777936097404
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3987874924014182890
+  },
+  "m_Name": "",
+  "balloon": {
+    "m_FileID": 0,
+    "m_PathID": -5094007448310285026
+  },
+  "thumbnailRoot": {
+    "m_FileID": 0,
+    "m_PathID": -4399358623490436408
+  },
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": -6272408035438697830
+  }
+}

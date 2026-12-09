@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7239574506785561926
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4199314919985820363
+  },
+  "m_Name": "",
+  "_effectGraphic": {
+    "m_FileID": 0,
+    "m_PathID": -3433140945607594528
+  },
+  "_effectGraphicIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "_defaultColorPalette": 50,
+  "_effectColorPalette": 43,
+  "_useCustomAlpha": 0,
+  "_customDefaultAlpha": 0.0,
+  "_customEffectAlpha": 1.0,
+  "_refreshColorWhenAwake": 1
+}
